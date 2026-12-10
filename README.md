@@ -1,5 +1,4 @@
-Course Management REST API with ResponseEntity
-**About the Project**
+**Course Management REST API with ResponseEntity**
 This project is a Spring Boot REST API developed to practice CRUD operations, HTTP status codes, 
 and ResponseEntity integration.
 
